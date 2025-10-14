@@ -1,0 +1,76 @@
+.w100vw {
+    width: 100vw;
+}
+
+.h10vh {
+    height: 10vh;
+}
+
+.h {
+    height: 100%;
+}
+
+.ml10vw {
+    margin-left: 10vw;
+}
+
+.flex {
+    display: flex;
+}
+
+.l0 {
+    left: 0;
+}
+
+.c1 {
+    background: #EDEDED;
+}
+
+.c2 {
+    background: white;
+}
+
+.p0 {
+  padding: 0;
+}
+
+.li-s0 {
+    list-style: 0;
+}
+.menu-list {
+  margin: 0;
+  padding: 0;
+}
+
+.menu-list li {
+  position: relative;
+}
+
+.menu-list a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+}
+
+.menu-list a:hover {
+  background-color: #555;
+}
+
+.submenu-list {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #444;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.submenu:hover .submenu-list {
+  display: block;
+}
+
+.submenu-list li a {
+  padding: 10px 20px;
+}
